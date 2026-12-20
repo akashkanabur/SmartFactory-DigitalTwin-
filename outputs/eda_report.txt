@@ -1,0 +1,212 @@
+
+============================================================
+DATASET SHAPE
+============================================================
+(200000, 22)
+
+
+============================================================
+DATASET COLUMNS
+============================================================
+['machine_id', 'machine_name', 'timestamp', 'temperature', 'vibration', 'rpm', 'power_kw', 'degradation', 'operating_cycles', 'fault', 'status', 'planned_seconds', 'running_seconds', 'total_units', 'good_units', 'ideal_units', 'energy_kwh', 'episode', 'cycle', 'is_anomaly', 'future_critical', 'risk_eligible']
+
+
+============================================================
+DATA TYPES
+============================================================
+machine_id           object
+machine_name         object
+timestamp            object
+temperature         float64
+vibration           float64
+rpm                 float64
+power_kw            float64
+degradation         float64
+operating_cycles      int64
+fault                object
+status               object
+planned_seconds       int64
+running_seconds       int64
+total_units           int64
+good_units            int64
+ideal_units         float64
+energy_kwh          float64
+episode               int64
+cycle                 int64
+is_anomaly            int64
+future_critical     float64
+risk_eligible         int64
+
+
+============================================================
+MISSING VALUES
+============================================================
+machine_id               0
+machine_name             0
+timestamp                0
+temperature              0
+vibration                0
+rpm                      0
+power_kw                 0
+degradation              0
+operating_cycles         0
+fault               182062
+status                   0
+planned_seconds          0
+running_seconds          0
+total_units              0
+good_units               0
+ideal_units              0
+energy_kwh               0
+episode                  0
+cycle                    0
+is_anomaly               0
+future_critical      45279
+risk_eligible            0
+
+
+============================================================
+INFINITE SENSOR VALUES
+============================================================
+temperature    0
+vibration      0
+rpm            0
+power_kw       0
+
+
+============================================================
+DUPLICATE READINGS
+============================================================
+0
+
+
+============================================================
+INVALID NEGATIVE SENSOR VALUES
+============================================================
+vibration    0
+rpm          0
+power_kw     0
+
+
+============================================================
+SENSOR STATISTICS
+============================================================
+       temperature   vibration         rpm    power_kw
+count   200000.000  200000.000  200000.000  200000.000
+mean        74.116       5.527    1636.541       6.788
+std         16.203       2.156     987.577       3.895
+min         35.040       0.660      97.510       1.350
+25%         62.060       3.810    1239.440       3.340
+50%         74.070       5.500    1385.140       6.750
+75%         85.200       7.160    2645.610       9.980
+max        140.730      14.430    3091.890      22.280
+
+
+============================================================
+SENSOR CORRELATIONS
+============================================================
+             temperature  vibration    rpm  power_kw
+temperature        1.000      0.801  0.399     0.249
+vibration          0.801      1.000  0.204     0.292
+rpm                0.399      0.204  1.000     0.476
+power_kw           0.249      0.292  0.476     1.000
+
+
+============================================================
+MACHINE DISTRIBUTION
+============================================================
+machine_name
+CNC Milling Machine    40000
+Industrial Motor       40000
+Conveyor Belt          40000
+Air Compressor         40000
+Hydraulic Press        40000
+
+
+============================================================
+AVERAGE READINGS BY MACHINE
+============================================================
+                     temperature  vibration       rpm  power_kw
+machine_name                                                   
+Air Compressor            88.126      6.452  2663.228     6.788
+CNC Milling Machine       77.857      5.934  2755.424     9.251
+Conveyor Belt             63.486      4.597   110.179     1.854
+Hydraulic Press           67.883      5.425  1322.952    12.334
+Industrial Motor          73.229      5.230  1330.924     3.711
+
+
+============================================================
+STATUS DISTRIBUTION
+============================================================
+          Count  Percentage
+status                     
+CRITICAL  45279       22.64
+NORMAL    82774       41.39
+WARNING   71947       35.97
+
+
+============================================================
+AVERAGE READINGS BY STATUS
+============================================================
+          temperature  vibration       rpm  power_kw
+status                                              
+CRITICAL       90.775      7.966  1524.643     7.658
+NORMAL         60.920      3.591  1715.807     6.049
+WARNING        78.814      6.221  1615.769     7.090
+
+
+============================================================
+ANOMALY DISTRIBUTION
+============================================================
+             Count  Percentage
+is_anomaly                    
+0            82774       41.39
+1           117226       58.61
+
+
+============================================================
+FUTURE CRITICAL DISTRIBUTION
+============================================================
+                  Count  Percentage
+future_critical                    
+0.0              144721       93.54
+1.0               10000        6.46
+
+
+============================================================
+FUTURE CRITICAL BY MACHINE
+============================================================
+future_critical        0.0   1.0
+machine_name                    
+Air Compressor       28909  2000
+CNC Milling Machine  28985  2000
+Conveyor Belt        28862  2000
+Hydraulic Press      29168  2000
+Industrial Motor     28797  2000
+
+
+============================================================
+TRAINING AND TESTING SPLIT
+============================================================
+Training records: 160000
+Testing records: 40000
+Training episodes: 16
+Testing episodes: 4
+
+
+============================================================
+TRAINING TARGET DISTRIBUTION
+============================================================
+                  Count  Percentage
+future_critical                    
+0.0              115805       93.54
+1.0                8000        6.46
+
+
+============================================================
+TESTING TARGET DISTRIBUTION
+============================================================
+                 Count  Percentage
+future_critical                   
+0.0              28916       93.53
+1.0               2000        6.47

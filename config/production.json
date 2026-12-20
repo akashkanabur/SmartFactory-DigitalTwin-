@@ -1,0 +1,7 @@
+{
+    "M001": {"ideal_units_per_minute": 30},
+    "M002": {"ideal_units_per_minute": 60},
+    "M003": {"ideal_units_per_minute": 120},
+    "M004": {"ideal_units_per_minute": 30},
+    "M005": {"ideal_units_per_minute": 30}
+}

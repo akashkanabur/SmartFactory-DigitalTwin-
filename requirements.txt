@@ -1,0 +1,27 @@
+
+# Data Processing
+numpy
+pandas
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic>=2,<3
+
+# Database
+sqlalchemy>=2,<3
+
+# Industrial IoT
+paho-mqtt>=2,<3
+
+# Dashboard
+streamlit>=1.37
+plotly
+
+# Networking
+requests
+websockets

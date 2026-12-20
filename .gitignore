@@ -1,0 +1,99 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# ==========================================
+# DATABASE FILES
+# ==========================================
+
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# ==========================================
+# GENERATED TRAINING DATA
+# ==========================================
+
+data/*.csv
+data/*.npy
+data/*.npz
+data/*.parquet
+
+# ==========================================
+# TRAINED MACHINE LEARNING MODELS
+# ==========================================
+
+models/*.joblib
+models/*.pkl
+models/*.pickle
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+
+*.log
+*.tmp
+*.bak
+logs/
+tmp/
+
+# ==========================================
+# TESTING AND COVERAGE
+# ==========================================
+
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# IDE AND OPERATING SYSTEM
+# ==========================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+
+.ipynb_checkpoints/
