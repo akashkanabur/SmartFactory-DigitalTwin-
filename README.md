@@ -1,4 +1,11 @@
 
+
+https://github.com/user-attachments/assets/7fe16b99-e3a8-427a-9540-ecf6cb6cd085
+
+
+
+
+
 # Smart Factory Intelligence & Digital Twin System
 
 An Industry 4.0 research prototype integrating Industrial
